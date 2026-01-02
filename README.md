@@ -166,17 +166,9 @@ eureka.instance.hostname=localhost
 eureka.instance.prefer-ip-address=true
 ```
 
-## 🧪 Tests
+## Captures d'ecran
+<img width="1847" height="1103" alt="Screenshot 2026-01-02 153715" src="https://github.com/user-attachments/assets/8cb0008a-4e28-40ea-9dab-5d6e26191003" />
 
-```bash
-# Tester les endpoints via Gateway
-curl http://localhost:8888/clients
-curl http://localhost:8888/client/1
-
-# Tester les endpoints directement
-curl http://localhost:8088/clients
-curl http://localhost:8088/client/1
-```
 
 ## 👨‍💻 Auteur
 
